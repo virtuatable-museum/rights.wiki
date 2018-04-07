@@ -2,6 +2,8 @@
 
 ## 400 errors (Bad Request)
 
+### Category ID not found
+
 ### Slug not given
 
 ### Slug in a wrong format
