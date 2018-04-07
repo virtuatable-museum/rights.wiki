@@ -2,4 +2,4 @@
 
 ## 404 errors (Not Found)
 
-### Right not found
+### Right ID not found
